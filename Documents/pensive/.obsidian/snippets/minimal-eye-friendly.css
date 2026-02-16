@@ -1,0 +1,73 @@
+/* Minimal & Eye-Friendly Obsidian */
+
+/* Hide unnecessary UI elements */
+.workspace-ribbon {
+  display: none !important;
+}
+
+.status-bar {
+  display: none !important;
+}
+
+/* Better line spacing and readability */
+.markdown-preview-view p,
+.markdown-source-view.mod-cm6 .cm-line {
+  line-height: 1.6 !important;
+  margin-bottom: 1em !important;
+}
+
+/* Softer colors for less eye strain */
+.markdown-preview-view {
+  color: var(--text-muted) !important;
+}
+
+/* Reduce header sizes for cleaner look */
+.markdown-preview-view h1 {
+  font-size: 1.5em !important;
+  font-weight: 600 !important;
+}
+
+.markdown-preview-view h2 {
+  font-size: 1.3em !important;
+  font-weight: 500 !important;
+}
+
+.markdown-preview-view h3 {
+  font-size: 1.1em !important;
+  font-weight: 500 !important;
+}
+
+/* Minimal link styling */
+.markdown-preview-view a {
+  text-decoration: none !important;
+  color: var(--text-accent) !important;
+  opacity: 0.8 !important;
+}
+
+.markdown-preview-view a:hover {
+  opacity: 1 !important;
+}
+
+/* Cleaner code blocks */
+.markdown-preview-view code {
+  background-color: var(--background-secondary) !important;
+  padding: 0.1em 0.3em !important;
+  border-radius: 3px !important;
+  font-size: 0.9em !important;
+}
+
+/* Wider editing area */
+.markdown-source-view.mod-cm6 .cm-editor {
+  max-width: none !important;
+  padding: 0 2em !important;
+}
+
+/* Focus mode - dim sidebar */
+.workspace-split.mod-left-split {
+  opacity: 0.7 !important;
+  transition: opacity 0.2s !important;
+}
+
+.workspace-split.mod-left-split:hover {
+  opacity: 1 !important;
+}

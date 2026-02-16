@@ -1,0 +1,16 @@
+{
+  "enabledCssSnippets": [
+    "matugen-theme",
+    "header_hide",
+    "hide-non-pdf",
+    "minimal-eye-friendly"
+  ],
+  "theme": "obsidian",
+  "cssTheme": "",
+  "interfaceFontFamily": "JetBrains Mono",
+  "textFontFamily": "JetBrains Mono",
+  "baseFontSize": 17,
+  "accentColor": "",
+  "nativeMenus": true,
+  "showRibbon": false
+}

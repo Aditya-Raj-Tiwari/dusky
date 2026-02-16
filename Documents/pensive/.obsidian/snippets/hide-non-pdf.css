@@ -1,0 +1,31 @@
+/* Hide non-PDF files and rest folder */
+
+/* Hide the rest folder completely */
+.nav-file-title[data-path*="rest/"],
+.nav-folder-title[data-path*="rest/"] {
+  display: none !important;
+}
+
+/* Hide non-PDF files in file explorer */
+.nav-file-title:not([data-path*=".pdf"]):not([data-path*=".md"]) {
+  display: none !important;
+}
+
+/* Only show PDFs and markdown files */
+.nav-file-title[data-path*=".pdf"],
+.nav-file-title[data-path*=".md"] {
+  display: flex !important;
+}
+
+/* Force Interface and Text Font */
+body {
+    --font-text: 'JetBrains Mono', monospace !important;
+    --font-interface: 'JetBrains Mono', monospace !important;
+    --font-monospace: 'JetBrains Mono', monospace !important;
+    font-family: 'JetBrains Mono', monospace !important;
+}
+
+/* Force Editor Font specifically */
+.markdown-source-view, .cm-scroller {
+    font-family: 'JetBrains Mono', monospace !important;
+}
